@@ -1,5 +1,5 @@
 # SOC-analyst-
-SOC Analyst Home Lab (Beginner–Intermediate)
+SOC Analyst Home Lab (B)
 soc-analyst-homelab/
 │── README.md
 │── architecture/
